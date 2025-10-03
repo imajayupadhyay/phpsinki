@@ -1,0 +1,43 @@
+/* Fix for fixed header navigation scroll offset */
+
+/* Add scroll padding to account for fixed header */
+html {
+    scroll-behavior: smooth;
+    /* Account for: fixed header height (100px) + top offset (24px = top-6) + extra padding (20px) */
+    scroll-padding-top: 144px;
+}
+
+/* Alternative method using CSS scroll-margin on target elements */
+section[id] {
+    scroll-margin-top: 144px;
+}
+
+/* Smooth scrolling for all anchor links */
+a[href^="#"] {
+    scroll-behavior: smooth;
+}
+
+/* Ensure sections have proper scroll margin */
+#services,
+#approach,
+#platforms,
+#insights,
+#contact {
+    scroll-margin-top: 144px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 1023px) {
+    html {
+        scroll-padding-top: 124px;
+    }
+
+    section[id],
+    #services,
+    #approach,
+    #platforms,
+    #insights,
+    #contact {
+        scroll-margin-top: 124px;
+    }
+}

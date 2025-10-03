@@ -1,0 +1,854 @@
+/* Contact Section Styles */
+.contact-section {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f5f5dc 0%, #fffef8 100%);
+    font-family: 'Instrument Sans', sans-serif;
+    padding: 120px 0 80px;
+    overflow: hidden;
+    padding-top: 180px!important;
+}
+.contact-hero{
+    padding-top: 30px;
+}
+
+/* Background Elements */
+.contact-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+}
+
+/* Brand Colors */
+.text-brand-dark {
+    color: #121212;
+}
+
+.text-brand-red {
+    color: #FF3621;
+}
+
+.bg-brand-red {
+    background-color: #FF3621;
+}
+
+.border-brand-red {
+    border-color: #FF3621;
+}
+
+/* Beige/Cream Colors for Background */
+.from-beige\/20 {
+    --tw-gradient-from: rgb(245 245 220 / 0.2);
+}
+
+.to-cream\/30 {
+    --tw-gradient-to: rgb(255 254 248 / 0.3);
+}
+
+/* Container Custom */
+.contact-section .container-custom {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+/* Left Container */
+.left-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.hero-text-content {
+    padding-right: 2rem;
+}
+
+/* Contact Items - No Container Style */
+.contact-item {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contact-item:hover {
+    transform: translateX(8px);
+}
+
+.contact-item:hover .contact-icon {
+    transform: scale(1.1);
+    background-color: rgba(255, 54, 33, 0.2);
+}
+
+.contact-item:hover .contact-icon svg {
+    color: #FF3621;
+    transform: scale(1.1);
+}
+
+/* Contact Form Card */
+.contact-form-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    height: fit-content;
+}
+
+.contact-form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Info Card */
+.contact-info-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Styles */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 54, 33, 0.15);
+}
+
+/* Custom Select Styling */
+.contact-form select {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Contact Items */
+.contact-item {
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(5px);
+}
+
+.contact-icon {
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    transform: scale(1.1);
+    background-color: rgba(255, 54, 33, 0.2);
+}
+
+/* Button Hover Effects */
+.btn-hover-effect {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-hover-effect:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 54, 33, 0.3);
+}
+
+/* Ripple Effect */
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.ripple:active::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* CTA Section Contact */
+.cta-section-contact .cta-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cta-section-contact .cta-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-up {
+    animation: slideUp 1s ease-out 0.2s;
+    animation-fill-mode: backwards;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 1s ease-out 0.4s;
+    animation-fill-mode: backwards;
+}
+
+.animate-slide-in-right {
+    animation: slideInRight 1s ease-out 0.6s;
+    animation-fill-mode: backwards;
+}
+
+.animate-fade-in-up {
+    animation: slideUp 1s ease-out 0.8s;
+    animation-fill-mode: backwards;
+}
+
+/* Pulse animations for background elements */
+.animate-pulse-slow {
+    animation: pulseSlowly 4s ease-in-out infinite;
+}
+
+.animate-pulse-slow-delayed {
+    animation: pulseSlowly 4.5s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+@keyframes pulseSlowly {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}
+
+/* Form Validation States */
+.contact-form input.invalid,
+.contact-form select.invalid,
+.contact-form textarea.invalid {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.contact-form input.valid,
+.contact-form select.valid,
+.contact-form textarea.valid {
+    border-color: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+/* Loading State for Submit Button */
+.submit-btn.loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.submit-btn.loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Custom Contact H1 Styling */
+.contact-hero-title {
+    font-size: 2rem !important; /* lg:text-2xl */
+    line-height: 2.5rem !important;
+}
+
+@media (min-width: 1280px) {
+    .contact-hero-title {
+        font-size: 4rem !important; /* xl:text-3xl */
+        line-height: 1 !important;
+    }
+}
+
+/* ============================================
+   RESPONSIVE STYLES - EXTRA LARGE SCREENS
+   ============================================ */
+
+/* 2XL Screens (1536px and above) */
+@media (min-width: 1536px) {
+    .contact-section .container-custom {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .contact-section h1 {
+        font-size: 100px;
+        line-height: 100px;
+    }
+
+    .contact-section h2 {
+        font-size: 64px;
+        line-height: 70px;
+    }
+}
+
+/* ============================================
+   RESPONSIVE STYLES - LARGE SCREENS
+   ============================================ */
+
+/* XL Screens (1280px - 1536px) */
+@media (max-width: 1536px) {
+    .contact-section h1 {
+        font-size: 90px;
+        line-height: 95px;
+    }
+
+    .contact-section h2 {
+        font-size: 56px;
+        line-height: 62px;
+    }
+}
+
+/* Large Screens (1024px - 1280px) */
+@media (max-width: 1280px) {
+    .contact-section {
+        padding: 100px 0 60px;
+    }
+
+    .contact-section .container-custom {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .contact-section h1 {
+        font-size: 80px;
+        line-height: 85px;
+    }
+
+    .contact-section h2 {
+        font-size: 48px;
+        line-height: 54px;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 2.5rem;
+    }
+}
+
+/* ============================================
+   RESPONSIVE STYLES - MEDIUM SCREENS
+   ============================================ */
+
+/* Laptop/Tablet Landscape (768px - 1024px) */
+@media (max-width: 1024px) {
+    .contact-section {
+        padding: 80px 0 50px;
+    }
+
+    .contact-section .container-custom {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .contact-section h1 {
+        font-size: 64px;
+        line-height: 70px;
+        margin-bottom: 2rem;
+    }
+
+    .contact-section h2 {
+        font-size: 36px;
+        line-height: 42px;
+    }
+
+    .contact-section .text-xl {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .left-container {
+        margin-bottom: 2rem;
+    }
+
+    .hero-text-content {
+        padding-right: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 2rem;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 2.5rem;
+    }
+}
+
+/* Tablet Portrait (640px - 768px) */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 60px 0 40px;
+    }
+
+    .contact-section .container-custom {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .contact-section h1 {
+        font-size: 48px;
+        line-height: 52px;
+        margin-bottom: 1.5rem;
+    }
+
+    .contact-section h2 {
+        font-size: 28px;
+        line-height: 34px;
+        margin-bottom: 1.5rem;
+    }
+
+    .contact-section .text-xl {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .contact-section .text-2xl {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    .left-container {
+        margin-bottom: 2rem;
+    }
+
+    .hero-text-content {
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 1.5rem;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 2rem;
+    }
+
+    .cta-section-contact .flex-col {
+        gap: 1rem;
+    }
+
+    .cta-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ============================================
+   RESPONSIVE STYLES - SMALL SCREENS
+   ============================================ */
+
+/* Mobile Landscape / Large Phones (480px - 640px) */
+@media (max-width: 640px) {
+    .contact-section {
+        padding: 50px 0 30px;
+    }
+
+    .contact-section h1 {
+        font-size: 36px;
+        line-height: 42px;
+        margin-bottom: 1rem;
+    }
+
+    .contact-section h2 {
+        font-size: 28px;
+        line-height: 34px;
+        margin-bottom: 1rem;
+    }
+
+    .contact-section .text-xl {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .contact-section .text-2xl {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 1.25rem;
+        border-radius: 20px;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        padding: 0.875rem 1rem;
+        font-size: 14px;
+    }
+
+    .submit-btn,
+    .cta-btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 14px;
+    }
+
+    .contact-info-card h3 {
+        font-size: 24px;
+        margin-bottom: 1.5rem;
+    }
+
+    .contact-item h4 {
+        font-size: 16px;
+    }
+
+    .contact-item .contact-icon {
+        padding: 0.625rem;
+    }
+
+    .contact-item .contact-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Mobile Portrait (320px - 480px) */
+@media (max-width: 480px) {
+    .contact-section {
+        padding: 40px 0 20px;
+    }
+
+    .contact-section .container-custom {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    .contact-section h1 {
+        font-size: 32px;
+        line-height: 38px;
+        margin-bottom: 0.875rem;
+    }
+
+    .contact-section h2 {
+        font-size: 22px;
+        line-height: 28px;
+        margin-bottom: 0.875rem;
+    }
+
+    .contact-section .text-xl {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .contact-section .text-2xl {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 1rem;
+        border-radius: 18px;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 1.25rem;
+        border-radius: 18px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        padding: 0.75rem 0.875rem;
+        font-size: 13px;
+    }
+
+    .submit-btn,
+    .cta-btn {
+        padding: 0.75rem 1.25rem;
+        font-size: 13px;
+    }
+
+    .contact-info-card h3 {
+        font-size: 20px;
+        margin-bottom: 1.25rem;
+    }
+
+    .contact-item {
+        gap: 0.75rem;
+    }
+
+    .contact-item h4 {
+        font-size: 15px;
+    }
+}
+
+/* Extra Small Mobile (Below 375px) */
+@media (max-width: 375px) {
+    .contact-section h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .contact-section h2 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 0.875rem;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 1rem;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        padding: 0.625rem 0.75rem;
+        font-size: 12px;
+    }
+
+    .submit-btn,
+    .cta-btn {
+        padding: 0.625rem 1rem;
+        font-size: 12px;
+    }
+}
+
+/* ============================================
+   LANDSCAPE ORIENTATION
+   ============================================ */
+
+@media (max-height: 600px) and (orientation: landscape) {
+    .contact-section {
+        padding: 40px 0 30px;
+    }
+
+    .contact-section h1 {
+        font-size: 36px;
+        line-height: 42px;
+        margin-bottom: 1rem;
+    }
+
+    .contact-section h2 {
+        font-size: 28px;
+        line-height: 34px;
+        margin-bottom: 1rem;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 1.5rem;
+    }
+
+    .cta-section-contact .cta-card {
+        padding: 2rem;
+    }
+}
+
+/* ============================================
+   TOUCH DEVICE OPTIMIZATIONS
+   ============================================ */
+
+@media (hover: none) and (pointer: coarse) {
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea,
+    .submit-btn,
+    .cta-btn {
+        min-height: 48px;
+    }
+
+    .contact-item:active {
+        transform: scale(0.98);
+    }
+
+    .btn-hover-effect:active {
+        transform: scale(0.98);
+    }
+}
+
+/* ============================================
+   REDUCED MOTION PREFERENCE
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-fade-in,
+    .animate-slide-up,
+    .animate-slide-in-left,
+    .animate-slide-in-right,
+    .animate-fade-in-up,
+    .animate-pulse-slow,
+    .animate-pulse-slow-delayed {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    .contact-form-card:hover,
+    .contact-info-card:hover,
+    .cta-section-contact .cta-card:hover,
+    .btn-hover-effect:hover,
+    .contact-item:hover {
+        transform: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form select:focus,
+    .contact-form textarea:focus {
+        transform: none;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .contact-section {
+        background: white;
+        padding: 2rem 0;
+        page-break-after: always;
+    }
+
+    .contact-background {
+        display: none;
+    }
+
+    .cta-section-contact {
+        display: none;
+    }
+
+    .submit-btn,
+    .cta-btn {
+        display: none;
+    }
+
+    .contact-form-card,
+    .contact-info-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}
+
+/* ============================================
+   HIGH CONTRAST MODE
+   ============================================ */
+
+@media (prefers-contrast: high) {
+    .contact-form-card,
+    .contact-info-card,
+    .cta-section-contact .cta-card {
+        border: 2px solid #000;
+        background: #fff;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        border: 2px solid #000;
+        background: #fff;
+    }
+
+    .submit-btn,
+    .cta-btn {
+        border: 2px solid;
+    }
+}
+
+/* Custom Button Alignment */
+.contact-form .submit-button-container {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    margin-top: 2rem !important;
+}
+
+.contact-form .submit-button-container button {
+    margin-left: auto !important;
+}

@@ -1,0 +1,42 @@
+RewriteEngine On
+
+# Enable mod_rewrite for clean URLs
+RewriteBase /SInki/
+
+# Specific routes for our pages
+RewriteRule ^contact/?$ contact.php [L]
+RewriteRule ^thank-you/?$ thank-you.php [L]
+
+# Default homepage
+RewriteRule ^/?$ index.php [L]
+
+# Allow direct access to existing files (CSS, JS, images, etc)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(.*)$ $1 [QSA,L]
+
+# 404 fallback
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Error pages
+ErrorDocument 404 /SInki/index.php
+
+# Security: Block access to sensitive files
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ~ "\.sql$">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Optimize performance
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+</IfModule>

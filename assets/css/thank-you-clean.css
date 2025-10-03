@@ -1,0 +1,101 @@
+/* Clean Thank You Page Styles */
+
+/* Remove any background gradients and animations for clean look */
+.thank-you-section {
+    background: #ffffff !important;
+    min-height: auto !important;
+    padding-top: 9rem !important; /* 128px to ensure visibility below header */
+    /* padding-bottom: 2rem !important; */
+}
+
+/* Ensure proper spacing and alignment */
+.thank-you-section .flex {
+    align-items: center;
+}
+
+/* Success icon clean styling */
+.thank-you-section .bg-green-500 {
+    background-color: #22c55e !important;
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2) !important;
+}
+
+/* Remove any animations for clean static look */
+.thank-you-section .animate-bounce,
+.thank-you-section .animate-ping,
+.thank-you-section .animate-pulse {
+    animation: none !important;
+}
+
+/* Clean typography */
+.thank-you-section h1 {
+    color: #374151 !important;
+    font-weight: 700 !important;
+}
+
+.thank-you-section p {
+    color: #6b7280 !important;
+    line-height: 1.6 !important;
+}
+
+/* Calendly section clean styling */
+.calendly-section {
+    background: #ffffff !important;
+    padding-top: 0 !important;
+}
+
+/* Remove container styling since Calendly has its own */
+.calendly-inline-widget {
+    background: #ffffff !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+/* Loading state styling */
+.calendly-thank-you-loading {
+    background: #ffffff !important;
+}
+
+.loading-spinner-calendly {
+    border-top-color: #22c55e !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .thank-you-section .gap-16 {
+        gap: 2rem !important;
+    }
+
+    .thank-you-section .text-center {
+        text-align: center !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .thank-you-section {
+        padding-top: 7rem !important; /* Increased for mobile header */
+        padding-bottom: 1rem !important;
+    }
+
+    .calendly-inline-widget {
+        height: 600px !important;
+        border-radius: 4px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .thank-you-section {
+        padding-top: 6rem !important; /* Adjusted for smaller mobile screens */
+        padding-bottom: 1rem !important;
+    }
+}
+
+/* Ensure full height visibility */
+.calendly-inline-widget iframe {
+    min-height: 700px !important;
+}
+
+@media (max-width: 768px) {
+    .calendly-inline-widget iframe {
+        min-height: 600px !important;
+    }
+}

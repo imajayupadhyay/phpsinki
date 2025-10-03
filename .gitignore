@@ -1,0 +1,104 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.tmp
+*.temp
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+*.code-workspace
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+package-lock.json
+yarn.lock
+
+# PHP
+*.log
+*.cache
+vendor/
+composer.lock
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Configuration Files (if they contain sensitive data)
+config/database.php
+.env
+.env.local
+.env.production
+
+# Backup Files
+*.bak
+*.backup
+*_backup.*
+*_old.*
+*.orig
+
+# Compiled Files
+*.min.css
+*.min.js
+dist/
+build/
+
+# Cache and Temporary Files
+cache/
+tmp/
+temp/
+.cache/
+*.pid
+*.seed
+*.pid.lock
+
+# Logs
+logs/
+*.log
+error.log
+access.log
+
+# Security
+.htpasswd
+*.pem
+*.key
+*.crt
+
+# Documentation (if auto-generated)
+docs/build/
+
+# WordPress (if using)
+wp-config.php
+wp-content/uploads/
+
+# Laravel (if using)
+storage/
+bootstrap/cache/
+
+# Images (if you want to exclude large images)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.svg
+
+# Project Specific
+# Add any project-specific files you want to ignore
+# example-config.php
+# test-data/

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Databricks Consulting Services</title>
+
+    <!-- Tailwind CSS Local -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <!-- Google Fonts - Instrument Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/sections/contact-section.css">
+
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+    <div id="navigation">
+    <nav class="navigation bg-white/75 backdrop-blur-sm shadow-custom fixed top-6 left-6 right-6 z-50 rounded-[20px] border border-brand-gray">
+        <div class="container-custom">
+            <div class="flex items-center justify-between h-[100px] px-7">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="/" class="flex items-center space-x-2 logo-container">
+                        <img class="sinkilogoclass" src="./assets/images/sinkilogo.png" alt="Sinki Logo">
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation - Centered -->
+                <div class="hidden lg:flex items-center absolute left-1/2 transform -translate-x-1/2">
+                    <div class="flex items-center space-x-12">
+                        <div class="nav-item">
+                            <a href="./index.html" class="nav-link text-brand-dark text-lg font-bold uppercase tracking-wide hover:text-brand-red transition-colors duration-300">
+                                Services
+                            </a>
+                        </div>
+                        <div class="nav-item">
+                            <a href="./index.html" class="nav-link text-brand-dark text-lg font-bold uppercase tracking-wide hover:text-brand-red transition-colors duration-300">
+                                Our Approach
+                            </a>
+                        </div>
+                        <div class="nav-item">
+                            <a href="./index.html" class="nav-link text-brand-dark text-lg font-bold uppercase tracking-wide hover:text-brand-red transition-colors duration-300">
+                                Platforms
+                            </a>
+                        </div>
+                        <div class="nav-item">
+                            <a href="./index.html" class="nav-link text-brand-dark text-lg font-bold uppercase tracking-wide hover:text-brand-red transition-colors duration-300">
+                                Insights
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Get Started Button -->
+                <div class="hidden lg:block">
+                    <a href="#get-started" class="inline-flex items-center px-10 py-3.5 border-2 border-brand-dark rounded-full text-brand-dark text-lg font-bold uppercase tracking-wide hover:bg-brand-dark hover:text-white transition-all duration-300 btn-hover-effect">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden mobile-menu-btn p-2 z-50 relative">
+                    <svg class="w-8 h-8 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu lg:hidden fixed top-0 right-0 h-full w-full sm:w-80 bg-white shadow-2xl transform translate-x-full transition-transform duration-300 z-50">
+        <div class="p-6 h-full flex flex-col">
+            <!-- Close Button -->
+            <button class="mobile-menu-close mb-8 ml-auto block p-2 rounded-full hover:bg-gray-100 transition-colors duration-200">
+                <svg class="w-8 h-8 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="flex flex-col space-y-4">
+                <!-- Services -->
+                <a href="#" class="mobile-menu-link group flex items-center px-4 py-4 border border-gray-200 rounded-xl hover:border-brand-red hover:bg-brand-red/5 transition-all duration-300">
+                    <div class="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center mr-4 group-hover:bg-brand-red group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-brand-red group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-brand-dark text-lg font-bold uppercase group-hover:text-brand-red transition-colors duration-300">Services</span>
+                        <p class="text-gray-500 text-sm font-normal">Our Solutions</p>
+                    </div>
+                </a>
+
+                <!-- Our Approach -->
+                <a href="#approach" class="mobile-menu-link group flex items-center px-4 py-4 border border-gray-200 rounded-xl hover:border-brand-red hover:bg-brand-red/5 transition-all duration-300">
+                    <div class="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center mr-4 group-hover:bg-brand-red group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-brand-red group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-brand-dark text-lg font-bold uppercase group-hover:text-brand-red transition-colors duration-300">Our Approach</span>
+                        <p class="text-gray-500 text-sm font-normal">How We Work</p>
+                    </div>
+                </a>
+
+                <!-- Platforms -->
+                <a href="#platforms" class="mobile-menu-link group flex items-center px-4 py-4 border border-gray-200 rounded-xl hover:border-brand-red hover:bg-brand-red/5 transition-all duration-300">
+                    <div class="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center mr-4 group-hover:bg-brand-red group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-brand-red group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-brand-dark text-lg font-bold uppercase group-hover:text-brand-red transition-colors duration-300">Platforms</span>
+                        <p class="text-gray-500 text-sm font-normal">Technology Stack</p>
+                    </div>
+                </a>
+
+                <!-- Insights -->
+                <a href="#insights" class="mobile-menu-link group flex items-center px-4 py-4 border border-gray-200 rounded-xl hover:border-brand-red hover:bg-brand-red/5 transition-all duration-300">
+                    <div class="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center mr-4 group-hover:bg-brand-red group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-brand-red group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-brand-dark text-lg font-bold uppercase group-hover:text-brand-red transition-colors duration-300">Insights</span>
+                        <p class="text-gray-500 text-sm font-normal">Resources & Blog</p>
+                    </div>
+                </a>
+
+                <!-- Contact Us -->
+                <a href="#contact" class="mobile-menu-link group flex items-center px-4 py-4 border border-gray-200 rounded-xl hover:border-brand-red hover:bg-brand-red/5 transition-all duration-300">
+                    <div class="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center mr-4 group-hover:bg-brand-red group-hover:scale-110 transition-all duration-300">
+                        <svg class="w-6 h-6 text-brand-red group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-brand-dark text-lg font-bold uppercase group-hover:text-brand-red transition-colors duration-300">Contact Us</span>
+                        <p class="text-gray-500 text-sm font-normal">Get In Touch</p>
+                    </div>
+                </a>
+
+                <!-- Get Started Button -->
+                <div class="pt-6 mt-6 border-t border-gray-200">
+                    <a href="#get-started" class="group inline-flex items-center justify-center w-full px-6 py-4 bg-brand-red border-2 border-brand-red rounded-xl text-white text-lg font-bold uppercase hover:bg-transparent hover:text-brand-red transition-all duration-300 shadow-lg hover:shadow-xl">
+                        <svg class="w-6 h-6 mr-3 group-hover:scale-110 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        Get Started
+                        <svg class="w-5 h-5 ml-3 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Contact Section -->
+    <section class="contact-section mt-15">
+        <div class="contact-background">
+            <div class="absolute inset-0 bg-gradient-to-br from-beige/20 to-cream/30"></div>
+            <div class="absolute top-20 left-20 w-96 h-96 bg-gradient-to-br from-brand-red/10 to-transparent rounded-full animate-pulse-slow"></div>
+            <div class="absolute bottom-20 right-20 w-80 h-80 bg-gradient-to-br from-brand-red/5 to-transparent rounded-full animate-pulse-slow-delayed"></div>
+        </div>
+
+        <div class="container-custom relative z-10 ">
+            <!-- Header Section -->
+            <div class="text-center mb-16 animate-fade-in">
+                <h3 class="text-xl lg:text-2xl text-brand-red font-semibold mb-6">Get in Touch With Us</h3>
+                <h1 class="contact-hero-title text-4xl sm:text-5xl md:text-6xl font-bold text-brand-dark leading-tight mb-8">
+                    Let's Simplify Your Databricks Journey
+                </h1>
+                <p class="text-lg lg:text-xl xl:text-2xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
+                    Whether you're exploring Databricks for the first time, scaling AI, or fixing data challenges, you don't have to do it alone. Our experts are here to listen, guide, and get you results faster.
+                </p>
+            </div>
+
+            <!-- Main Content Container -->
+            <div class="w-full px-4 sm:px-8 lg:px-20 xl:px-32">
+                <div class="overflow-hidden rounded-3xl shadow-2xl w-full">
+
+                    <!-- Form Container - Full Width -->
+                    <div class="bg-gray-50 p-6 sm:p-8 lg:p-12">
+                        <form class="contact-form space-y-6" action="process_contact.php" method="POST">
+                            <!-- Row 1: Name, Email, Phone -->
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8">
+                                <!-- Name Field -->
+                                <div class="form-group relative">
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Your First Name"
+                                        class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900 placeholder-gray-500"
+                                        required
+                                    >
+                                </div>
+
+                                <!-- Email Field -->
+                                <div class="form-group relative">
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="Your Business Email"
+                                        class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900 placeholder-gray-500"
+                                        required
+                                    >
+                                </div>
+
+                                <!-- Phone Field -->
+                                <div class="form-group relative">
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="Your Phone number"
+                                        class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900 placeholder-gray-500"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <!-- Row 2: Company and Services -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                                <!-- Company Field -->
+                                <div class="form-group relative">
+                                    <label for="company" class="block text-sm font-medium text-gray-700 mb-2">Company</label>
+                                    <input
+                                        type="text"
+                                        id="company"
+                                        name="company"
+                                        placeholder="Your Company Name"
+                                        class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900 placeholder-gray-500"
+                                        required
+                                    >
+                                </div>
+
+                                <!-- Services Dropdown -->
+                                <div class="form-group relative">
+                                    <label for="services" class="block text-sm font-medium text-gray-700 mb-2">Services</label>
+                                    <select
+                                        id="services"
+                                        name="services"
+                                        class="w-full px-0 py-3 pr-8 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900"
+                                        style="appearance: none; -webkit-appearance: none; -moz-appearance: none;"
+                                        required
+                                    >
+                                        <option value="" disabled selected>Select your service</option>
+                                        <option value="databricks-implementation">Databricks Implementation</option>
+                                        <option value="data-engineering">Data Engineering</option>
+                                        <option value="ai-ml-consulting">AI/ML Consulting</option>
+                                        <option value="data-migration">Data Migration</option>
+                                        <option value="training-support">Training & Support</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <div class="absolute inset-y-0 right-0 flex items-center pr-2 pointer-events-none">
+                                        <!-- <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                        </svg> -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Row 3: Message Field -->
+                            <div class="form-group relative">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="4"
+                                    placeholder="Tell us how we can help you with Databricks..."
+                                    class="w-full px-0 py-3 bg-transparent border-0 border-b-2 border-gray-300 focus:outline-none focus:border-brand-red transition-all duration-300 text-gray-900 placeholder-gray-500 resize-none"
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="submit-button-container">
+                                <button
+                                    type="submit"
+                                    class="bg-brand-red text-white font-bold py-3 sm:py-4 px-8 sm:px-10 rounded-full hover:bg-transparent hover:text-brand-red border-2 border-brand-red transition-all duration-300 text-sm sm:text-base"
+                                >
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+<!-- Full Width Dark Container - Parent Container -->
+<div class="w-full bg-[#121212] relative">
+    <!-- CTA Section with Glass Effect -->
+    <div class="relative pt-16 sm:pt-24 lg:pt-32 pb-8 sm:pb-12 lg:pb-16">
+        <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-[50px]">
+            <div class="relative overflow-hidden rounded-[20px] sm:rounded-[30px] min-h-[300px] sm:h-[350px] group bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-500 cursor-pointer">
+                <!-- Glass container background -->
+                <div class="absolute inset-0 bg-black group-hover:bg-black/90 transition-all duration-500"></div>
+
+                <!-- Glass morphism border -->
+                <div class="absolute inset-0 rounded-[30px] border border-white/15 group-hover:border-white/25 transition-all duration-500"></div>
+
+                <!-- Content Container -->
+                <div class="relative h-full flex flex-col lg:flex-row items-center p-6 sm:p-8 lg:px-16">
+                    <!-- Left Container - 70% -->
+                    <div class="w-full lg:w-[70%] flex flex-col justify-center text-center lg:text-left">
+                        <!-- Row 1: Heading (full width) -->
+                        <div class="mb-6 sm:mb-8">
+                            <h2 class="text-2xl sm:text-3xl lg:text-4xl xl:text-[48px] font-semibold text-white leading-tight sm:leading-[40px] lg:leading-[55px] group-hover:text-brand-red transition-colors duration-300">
+                                Ready to Get More from Databricks?
+                            </h2>
+                        </div>
+
+                        <!-- Row 2: Split into two columns on desktop, stacked on mobile -->
+                        <div class="flex flex-col lg:flex-row space-y-6 lg:space-y-0">
+                            <!-- Left column: Paragraph -->
+                            <div class="flex-1 lg:pr-8">
+                                <p class="text-lg sm:text-xl lg:text-[22px] text-white leading-relaxed lg:leading-[32px]">
+                                    Stop wrestling with data. Let's turn it into outcomes that matter.
+                                </p>
+                            </div>
+
+                            <!-- Right column: Button -->
+                            <div class="flex justify-center lg:justify-start lg:items-center">
+                                <a href="#" class="bg-brand-red text-white font-bold py-3 sm:py-3.5 px-6 sm:px-8 lg:px-10 rounded-full hover:bg-red-600 transition-all duration-300 transform hover:scale-105 group-hover:scale-110 group-hover:rotate-2 flex items-center gap-2 text-sm sm:text-[16px] uppercase tracking-[0.36px] border-2 border-brand-red">
+                                    <span>TALK TO AN EXPERT</span>
+                                    <div class="w-6 h-6 sm:w-8 sm:h-8 flex items-center justify-center">
+                                        <svg class="w-4 h-4 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Container - 30% (Hidden on mobile and tablet) -->
+                    <div class="hidden xl:flex w-[30%] justify-center items-center">
+                        <!-- Circular Badge with Curved Text -->
+                        <div class="relative group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                            <!-- Outer Circle -->
+                            <div class="w-[180px] h-[180px] rounded-full border-2 border-white flex items-center justify-center group-hover:border-brand-red transition-all duration-500">
+                                <!-- Inner Circle -->
+                                <div class="w-[120px] h-[120px] rounded-full border-2 border-white flex items-center justify-center group-hover:border-brand-red transition-all duration-500">
+                                    <!-- Center Icon/Logo -->
+                                    <div class="w-[80px] h-[80px] bg-brand-red rounded-full flex items-center justify-center group-hover:bg-white transition-all duration-500 shadow-2xl">
+                                        <svg class="w-8 h-8 text-white group-hover:text-brand-red transition-all duration-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- Curved Text around the circle -->
+                                <svg class="absolute inset-0 w-full h-full" viewBox="0 0 180 180">
+                                    <defs>
+                                        <path id="circle-path" d="M 90,90 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"/>
+                                    </defs>
+                                    <text class="fill-white group-hover:fill-brand-red text-[14px] font-bold uppercase tracking-wide transition-all duration-500" style="font-family: 'Instrument Sans', sans-serif;">
+                                        <textPath href="#circle-path" startOffset="0%">
+                                            START A CONVERSATION ~ START A CONVERSATION ~
+                                        </textPath>
+                                    </text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Content -->
+    <footer class="footer-section relative">
+    <div class="container-custom max-w-[1920px] mx-auto px-12 lg:px-24">
+        
+        <!-- Main Footer Content -->
+        <div class="footer-grid pb-12 border-b border-white/10">
+            
+            <!-- Column 1: Logo and Description -->
+            <div class="footer-col footer-col-wide">
+                <!-- Logo -->
+                <div class="mb-6">
+                    <img src="./assets/images/sinkidarkmode.png" 
+                         alt="Sinki Logo" 
+                         class="h-20 w-auto"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                
+                <!-- Description -->
+                <p class="text-white text-xl leading-[28px] tracking-[0.4px] mb-8">
+                    Data & AI That Drives Real Business Impact
+                </p>
+
+                <!-- Footer Links -->
+                <div class="footer-bottom-links">
+                    <a href="#help" class="hover:text-brand-red transition-colors duration-300">Help</a>
+                    <span class="text-white/30">|</span>
+                    <a href="#privacy" class="hover:text-brand-red transition-colors duration-300">Privacy Policy</a>
+                    <span class="text-white/30">|</span>
+                    <a href="#terms" class="hover:text-brand-red transition-colors duration-300">Term's & Condition</a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Link -->
+            <div class="footer-col">
+                <h3 class="text-white text-2xl font-bold tracking-[0.48px] mb-8">
+                    Quick Link
+                </h3>
+                <ul class="space-y-5">
+                    <li>
+                        <a href="#company" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Company
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#insights" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Insights
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#industries" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Industries
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div class="footer-col">
+                <h3 class="text-white text-2xl font-bold tracking-[0.48px] mb-8">
+                    Services
+                </h3>
+                <ul class="space-y-5">
+                    <li>
+                        <a href="#service-1" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Data Engineering & Modernization
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#service-2" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Data Management & Governance
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#service-3" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Data Analytics & Business Intelligence
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#service-4" class="text-white text-xl font-medium hover:text-brand-red transition-colors duration-300 inline-block">
+                            Data Science
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact -->
+            <div class="footer-col footer-col-contact">
+                <h3 class="text-white text-2xl font-bold tracking-[0.48px] mb-8">
+                    Contact
+                </h3>
+                
+                <!-- Phone and Email -->
+                <div class="mb-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-9 h-9 text-black" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                            </svg>
+                        </div>
+                        <div class="text-white text-xl font-medium leading-[28px]">
+                            <p>+123 456 789</p>
+                            <p>domain@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-start gap-4">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-9 h-9 text-black" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                    </div>
+                    <div class="text-white text-xl font-medium leading-[28px]">
+                        <p>D-5, Third Floor, Logix Infotech Park, Sec- 59, Noida – 201301</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Copyright Section -->
+        <div class="pt-8 text-center">
+            <p class="text-white text-lg font-medium leading-[25.2px] tracking-[0.36px]">
+                Copyright © 2025 All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+    
+
+    <!-- Enhanced Form Validation & Animations -->
+    <script src="./assets/js/contact-form.js"></script>
+    <script src="./assets/js/scroll-effects.js"></script>
+
+</body>
+</html>
